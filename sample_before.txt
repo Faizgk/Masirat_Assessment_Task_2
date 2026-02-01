@@ -1,0 +1,25 @@
+[
+  {
+    _id: ObjectId('697fdcdeb998d166fa5f7eb6'),
+    name: 'Sarah Parakavi',
+    email: 'saraj@org.com',
+    age: '20'
+  },
+  {
+    _id: ObjectId('697fdcdeb998d166fa5f7eb7'),
+    name: 'John BadEmail',
+    email: 'john_at_org.com',
+    age: '35'
+  },
+  {
+    _id: ObjectId('697fdcdeb998d166fa5f7eb8'),
+    name: 'Alex Smith',
+    email: 'alex@web.com',
+    age: 28
+  },
+  {
+    _id: ObjectId('697fdcdeb998d166fa5f7eb9'),
+    name: 'Zakariya',
+    email: 'zakariya@dev.com'
+  }
+]
